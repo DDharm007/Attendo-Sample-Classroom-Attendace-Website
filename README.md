@@ -1,4 +1,4 @@
-Attendo — Real‑Time Attendance
+<h1>Attendo — Real‑Time Attendance</h1>
 Camera‑assisted attendance with live dashboards, class reports, student badges, and one‑click exports.
 
 <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=2500&pause=700&color=1C8CFE&center=true&vCenter=true&width=800&lines=Live+Dashboard+%E2%80%A2+Auto-Refresh;Camera+Detection+%E2%80%A2+Palm+Override;CSV%2FPDF+Exports+%E2%80%A2+Badges%2FStreaks" alt="Animated headline"> </p> <p align="center"> <img src="https://img.shields.io/badge/status-active-brightgreen?style=for-the-badge" alt="status"> <img src="https://img.shields.io/badge/built%20for-schools-blue?style=for-the-badge" alt="schools"> <img src="https://img.shields.io/badge/license-MIT-black?style=for-the-badge" alt="license"> <img src="https://img.shields.io/badge/deploy-Netlify-00C7B7?logo=netlify&style=for-the-badge" alt="netlify"> </p>
