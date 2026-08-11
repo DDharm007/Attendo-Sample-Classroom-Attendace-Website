@@ -70,3 +70,5 @@ docs/media/realtime.gif — camera detection flow
 
 Contributing
 Pull requests are welcome. Open an issue for features like offline mode, role‑based analytics, or alternate detectors.
+
+Lorem 10
